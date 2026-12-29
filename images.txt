@@ -1,1 +1,1 @@
-docker-autocompose
+red5d/docker-autocompose
