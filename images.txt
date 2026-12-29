@@ -1,1 +1,1 @@
-dameng/dm8:latest
+docker-autocompose
